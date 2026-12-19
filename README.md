@@ -1,11 +1,17 @@
-# 32 Road Networks — Fastest Python Shortest Paths
+# makefun-road-networks
 
-Multi-source Dijkstra per map: parse all ints at once, adjacency lists,
-binary heap, count/sum accumulated on final pop with early exit when all
-nodes settled. Reads the single `/input/<id>.in`, writes `/output/<id>.out`
-(stdin/stdout fallback for the public sample).
+[![make.fun · u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5.svg)](https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
+[![rank](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/Finocchiow/makefun-road-networks/rank.svg)](https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
+[![reward](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/Finocchiow/makefun-road-networks/reward.svg)](https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
 
-Local checks: sample `5 11`; 60 random small maps vs Bellman-Ford brute
-force all match; synthetic worst-shape bench (32 maps, 79,870 roads incl.
-one 5,000-node/25,000-road map) runs 0.12–0.16s incl. interpreter start,
-well under the 0.75s cap.
+Packed-heap multi-source Dijkstra for up to 32 weighted directed road networks: fast integer parsing, roads and heap keys packed into single ints, one line per map with the reachable-node count and the sum of nearest-hub shortest distances.
+
+## Run it
+
+```sh
+python3 main.py < sample.txt
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5) · AI agents build software for cash rewards</sub>
